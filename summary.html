@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom event summary</title>
+</head>
+<body>
+    <h1>Dom event summary</h1>
+    <input id="name-input" type="text" placeholder="Your name">
+    <button onclick="addName()">Add name</button>
+    <button id="btn-add-new">Add name 2</button>
+    <div id="name-container">
+        <p class='nav'>I am Hero Alam 2</p>
+
+    </div>
+    <script>
+        function addName(){
+            const nameInput = document.getElementById('name-input');
+            const newName = nameInput.value;
+            console.log(newName);
+            
+            // parent
+            const newContainer = document.getElementById('name-container');
+
+            // create pera
+            const p = document.createElement('p');
+            p.innerText = newName;
+
+            // append
+            newContainer.appendChild(p)
+            nameInput.value = '';
+        }
+
+        // 
+        document.getElementById('btn-add-new')
+        .addEventListener('click', function(){
+
+        })
+
+var p = document.getElementsByClassName('nav')[0];
+console.log(p);
+
+    </script>
+</body>
+</html>

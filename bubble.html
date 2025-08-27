@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble in js</title>
+    <style>
+        body{
+            border: 2px solid salmon;
+            margin: 5px;
+        }
+        section{
+            border: 2px solid green;
+            margin: 5px;
+        }
+        ol{
+            border: 2px solid purple;
+            margin: 5px;
+        }
+        li{
+            border: 2px solid blue;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body id="body-container">
+    <h1>Explore the bubble</h1>
+    <section id="list-container">
+        <h3>Explore the list</h3>
+         
+        <ol id="list-items">
+            <li id="list-item-01">Lorem, ipsum.</li>
+            <li id="list-item-02">Sint, quisquam.</li>
+            <li id="list-item-03">Praesentium, sit!</li>
+            <li id="list-item-04">Quis, nisi?</li>
+            <li id="list-item-05">Harum, consequatur!</li>
+            <li id="list-item-06">Ab, totam.</li>
+            <li id="list-item-07">Natus, porro?</li>
+        </ol>
+    </section>
+
+    <script>
+        // item 3 click handler
+        document.getElementById('list-item-03')
+        .addEventListener('click', function(event){
+            console.log('list clicked');
+            // event.stopPropagation();
+            event.stopImmediatePropagation()
+        })
+        // item 3 click handler
+        document.getElementById('list-item-03')
+        .addEventListener('click', function(event){
+            console.log('list second clicked');
+        })
+
+         // item 3 click handler
+        document.getElementById('list-item-03')
+        .addEventListener('click', function(event){
+            console.log('list third clicked');
+        })
+
+        // ol click handler
+        document.getElementById('list-items')
+        .addEventListener('click', function(){
+            console.log('items clicked');
+        })
+
+        // section click handler
+         document.getElementById('list-container')
+        .addEventListener('click', function(){
+            console.log('section clicked');
+        })
+
+        // body click handler
+         document.getElementById('body-container')
+        .addEventListener('click', function(){
+            console.log('body clicked');
+        })
+    </script>
+</body>
+</html>
